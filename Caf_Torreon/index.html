@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Torreón — Café & Ajedrez</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900&family=Cormorant+Garamond:wght@300;400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Fondo tablero ajedrez -->
+  <div class="chess-bg"></div>
+
+  <!-- ══ NAVEGACIÓN ══ -->
+  <nav>
+    <a href="#hero" class="nav-logo">EL TORRE<span>ÓN</span></a>
+    <ul>
+      <li><a href="#menu">Menú</a></li>
+      <li><a href="#torneos">Torneos</a></li>
+      <li><a href="#torneos" class="nav-cta">Inscribirse</a></li>
+    </ul>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <div id="hero">
+    <div class="hero-glow"></div>
+    <div class="hero-piece left">♜</div>
+    <div class="hero-piece right">♚</div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow">Café &amp; Ajedrez</p>
+      <h1 class="hero-title">El Torre<em>ón</em></h1>
+      <div class="hero-divider"></div>
+      <p class="hero-sub">Donde cada partida comienza con una buena taza de café.</p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn-primary">Ver Menú</a>
+        <a href="#torneos" class="btn-outline">Próximos Torneos</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Descubrir</span>
+      <div class="scroll-line"></div>
+    </div>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ MENÚ ══ -->
+  <div class="menu-wrapper">
+    <section id="menu">
+
+      <div class="reveal">
+        <p class="section-label">♟ Nuestra Carta</p>
+        <h2 class="section-title">El <em>Menú</em></h2>
+        <p class="section-desc">Selección de granos de origen único, preparados con precisión. Igual que el ajedrez, el café es cuestión de método.</p>
+      </div>
+
+      <div class="menu-grid reveal">
+
+        <!-- Cafés Clásicos -->
+        <div class="menu-category">
+          <h3>☕ Cafés Clásicos</h3>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Espresso</div>
+              <div class="menu-item-desc">Doble extracción, cuerpo intenso</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$38</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Americano</div>
+              <div class="menu-item-desc">Espresso con agua caliente filtrada</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$42</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Cappuccino</div>
+              <div class="menu-item-desc">Leche vaporizada, espuma sedosa</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$52</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Latte</div>
+              <div class="menu-item-desc">Suave, con arte en la taza</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$55</div>
+          </div>
+        </div>
+
+        <!-- Especialidades -->
+        <div class="menu-category">
+          <h3>✦ Especialidades</h3>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">El Gambito Negro</div>
+              <div class="menu-item-desc">Espresso, carbón activado, leche de coco</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$72</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Jaque Mate</div>
+              <div class="menu-item-desc">Cold brew 24h, ron añejo, naranja</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$85</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">La Reina Blanca</div>
+              <div class="menu-item-desc">Matcha, vainilla bourbon, espuma de leche</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$68</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Torre de Caramelo</div>
+              <div class="menu-item-desc">Caramel macchiato, sal marina, avellana</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$65</div>
+          </div>
+        </div>
+
+        <!-- Para Acompañar -->
+        <div class="menu-category">
+          <h3>🍰 Para Acompañar</h3>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Tarta de queso</div>
+              <div class="menu-item-desc">Horneada lento, base de galleta de cacao</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$55</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Brownie de tablero</div>
+              <div class="menu-item-desc">Doble chocolate, nuez, sal gruesa</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$48</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Croissant de almendra</div>
+              <div class="menu-item-desc">Mantequilla francesa, relleno de frangipane</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$52</div>
+          </div>
+
+          <div class="menu-item">
+            <div>
+              <div class="menu-item-name">Cantucci &amp; café</div>
+              <div class="menu-item-desc">Biscotti artesanal con espresso doble</div>
+            </div>
+            <div class="menu-item-dots"></div>
+            <div class="menu-item-price">$60</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </div>
+
+  <div class="sep"></div>
+
+  <!-- ══ TORNEOS ══ -->
+  <section id="torneos">
+
+    <div class="reveal">
+      <p class="section-label">♛ Competencia</p>
+      <h2 class="section-title">Próximos <em>Torneos</em></h2>
+      <p class="section-desc">Cada mes organizamos torneos abiertos para todos los niveles. Ven, compite y disfruta una buena taza.</p>
+    </div>
+
+    <div class="torneos-layout">
+
+      <!-- Lista de torneos — generada dinámicamente por script.js -->
+      <div class="reveal" id="torneos-lista"></div>
+
+      <!-- Formulario de inscripción -->
+      <div class="form-card reveal">
+
+        <div id="form-content">
+          <h3 class="form-title">Inscripción</h3>
+          <p class="form-subtitle">Reserva tu lugar antes de que se agoten.</p>
+
+          <div class="form-group">
+            <label for="sel-torneo">Torneo</label>
+            <select id="sel-torneo">
+              <option value="">— Selecciona un torneo —</option>
+              <option value="blitz"> Chess Blitz (22 Mar)</option>
+              <option value="clasico">Festival de Ajedrez Femenil(8 Mar)</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inp-nombre">Nombre</label>
+              <input type="text" id="inp-nombre" placeholder="Tu nombre">
+            </div>
+            <div class="form-group">
+              <label for="inp-apellido">Apellido</label>
+              <input type="text" id="inp-apellido" placeholder="Tu apellido">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="inp-email">Correo electrónico</label>
+            <input type="email" id="inp-email" placeholder="correo@ejemplo.com">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="inp-tel">Teléfono</label>
+              <input type="tel" id="inp-tel" placeholder="+52 000 000 0000">
+            </div>
+            <div class="form-group">
+              <label for="sel-nivel">Nivel</label>
+              <select id="sel-nivel">
+                <option value="">Selecciona</option>
+                <option>Principiante</option>
+                <option>Intermedio</option>
+                <option>Avanzado</option>
+                <option>Competitivo (FIDE)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="inp-lichess">Usuario en Lichess (opcional)</label>
+            <input type="text" id="inp-lichess" placeholder="tu_usuario">
+          </div>
+
+          <button class="form-submit" id="btn-submit">Reservar mi lugar ♟</button>
+
+          <p class="form-note">
+            Recibirás confirmación por correo. El pago se realiza en el café el día del torneo.
+          </p>
+        </div>
+
+        <!-- Mensaje de éxito -->
+        <div class="success-msg" id="success-msg">
+          <div class="chess-icon">♚</div>
+          <h3>¡Inscripción recibida!</h3>
+          <p>Te enviaremos los detalles por correo.<br>¡Nos vemos en el tablero!</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="sep"></div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-logo">EL TORREÓN</div>
+    <div class="footer-info">
+      Diego de Mazariegos, Parque la Merced<br>
+      29200 San Cristóbal de Las Casas, Chiapas<br>
+      967 631 5232
+    </div>
+    <div class="footer-hours">
+      <strong>Horario</strong>
+      Lun – Dom · 8:00 – 20:00
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
